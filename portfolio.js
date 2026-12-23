@@ -1,83 +1,7 @@
 // Updated by the portfolio editor. Keep the data in JSON format.
 window.portfolio = {
-  "name": "Alex Morgan",
-  "role": "Data Analyst",
-  "intro": "I use SQL, Python and interactive dashboards to explore how customers shop, which products they return and where deliveries slow down.",
-  "status": "Open to opportunities",
-  "location": "",
-  "portrait": "assets/portrait.png",
-  "resume": "",
-  "email": "alex@example.com",
-  "phone": "",
-  "linkedin": "",
-  "github": "",
-  "otherSocial": "",
-  "skills": [
-    {
-      "name": "SQL",
-      "details": "I join orders and returns to measure revenue after refunds."
-    },
-    {
-      "name": "Python",
-      "details": "I check data quality and automate recurring reports."
-    },
-    {
-      "name": "Power BI",
-      "details": "I build dashboards with filters for dates, regions and categories."
-    },
-    {
-      "name": "Excel",
-      "details": "I use pivot tables to explore trends and reconcile totals."
-    },
-    {
-      "name": "Pandas",
-      "details": "I clean transaction data and group customers by purchase history."
-    },
-    {
-      "name": "Tableau",
-      "details": "I visualise changes across regions and time."
-    }
-  ],
-  "projects": [
-    {
-      "title": "Retail sales review",
-      "tools": "SQL, Power BI",
-      "summary": "Which product categories contribute the most revenue after refunds?",
-      "cover": "Sales",
-      "current": false,
-      "method": "",
-      "result": "",
-      "image": "",
-      "link": ""
-    },
-    {
-      "title": "Customer retention",
-      "tools": "Python, Pandas",
-      "summary": "I compare repeat purchases across monthly customer groups.",
-      "cover": "Churn",
-      "current": true,
-      "method": "",
-      "result": "",
-      "image": "",
-      "link": ""
-    },
-    {
-      "title": "Delivery performance",
-      "tools": "Tableau, Excel",
-      "summary": "I track delivery delays by region to identify routes worth investigating.",
-      "cover": "Delivery",
-      "current": false,
-      "method": "",
-      "result": "",
-      "image": "",
-      "link": ""
-    }
-  ],
-  "experience": [],
-  "education": [],
-  "certifications": [],
   "appearance": {
-    "theme": "light",
+    "theme": "dark",
     "headingFont": "jakarta",
     "bodyFont": "jakarta",
     "light": {
@@ -86,7 +10,7 @@ window.portfolio = {
       "text": "#101c34"
     },
     "dark": {
-      "accent": "#86afff",
+      "accent": "#62d9e9",
       "background": "#0c1424",
       "text": "#f1f5ff"
     }
@@ -120,5 +44,86 @@ window.portfolio = {
       "id": "contact",
       "visible": true
     }
-  ]
+  ],
+  "name": "Rohit Kumar Giri",
+  "role": "Civil Engineer",
+  "intro": "I use SQL, Python and interactive dashboards to explore how customers shop, which products they return and where deliveries slow down.",
+  "status": "Open to opportunities",
+  "location": "",
+  "portrait": "assets/portrait-7ff8ca55-2617-42f2-aa1b-9883e5d73c40.jpg",
+  "resume": "",
+  "email": "alex@example.com",
+  "phone": "",
+  "linkedin": "",
+  "github": "",
+  "otherSocial": "",
+  "portraitCrop": {
+    "zoom": 1,
+    "x": 50,
+    "y": 35
+  },
+  "skills": [
+    {
+      "name": "SQL",
+      "details": "I join orders and returns to measure revenue after refunds."
+    },
+    {
+      "name": "Python",
+      "details": "I check data quality and automate recurring reports."
+    },
+    {
+      "name": "Power BI",
+      "details": "I build dashboards with filters for dates, regions and categories."
+    },
+    {
+      "name": "Excel",
+      "details": "I use pivot tables to explore trends and reconcile totals."
+    },
+    {
+      "name": "Pandas",
+      "details": "I clean transaction data and group customers by purchase history."
+    },
+    {
+      "name": "Tableau",
+      "details": "I visualise changes across regions and time."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Retail sales review",
+      "tools": "SQL, Power BI",
+      "summary": "Which product categories contribute the most revenue after refunds?",
+      "method": "",
+      "result": "",
+      "current": false,
+      "cover": "Sales",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Customer retention",
+      "tools": "Python, Pandas",
+      "summary": "I compare repeat purchases across monthly customer groups.",
+      "method": "",
+      "result": "",
+      "current": true,
+      "cover": "Churn",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Delivery performance",
+      "tools": "Tableau, Excel",
+      "summary": "I track delivery delays by region to identify routes worth investigating.",
+      "method": "",
+      "result": "",
+      "current": false,
+      "cover": "Delivery",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "experience": [],
+  "education": [],
+  "certifications": []
 };
