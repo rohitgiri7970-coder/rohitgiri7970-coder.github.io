@@ -124,7 +124,14 @@ window.portfolio = {
     }
   ],
   "experience": [],
-  "education": [],
+  "education": [
+    {
+      "title": "B.Tech Civil",
+      "organization": "LNCT, Bhopal",
+      "dates": "2024-Present",
+      "description": ""
+    }
+  ],
   "certifications": [
     {
       "link": "assets/link-2ba2ec6b-0731-45e2-8aac-13b4fe88b4af.png",
