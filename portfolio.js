@@ -125,5 +125,13 @@ window.portfolio = {
   ],
   "experience": [],
   "education": [],
-  "certifications": []
+  "certifications": [
+    {
+      "link": "assets/link-2ba2ec6b-0731-45e2-8aac-13b4fe88b4af.png",
+      "title": "Certificate of Internship",
+      "issuer": "Shahi Survey Academy",
+      "date": "04/10/2026",
+      "description": "Professional  internship in Total Station and DGPS at Shahi Survey Academy from 3 to 4  October 2026"
+    }
+  ]
 };
